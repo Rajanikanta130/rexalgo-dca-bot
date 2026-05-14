@@ -1,0 +1,6 @@
+.env
+__pycache__/
+bot_state.json
+*.pyc
+.DS_Store
+research/
